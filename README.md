@@ -1,7 +1,12 @@
-# news-image-20261205 — The World in One Image
+# news-image-20261205
+
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/banban561128/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/banban561128/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 Entry for the make.fun competition **"Sum up 5 December's world news in one image"**
 (`news-image-20261205`, $100, deadline 2026-12-07 00:00 UTC).
+See the [bounty page](https://make.fun/bounty/news-image-20261205).
 
 ## What it is
 
@@ -29,6 +34,12 @@ Sources: Reuters, BBC, AP reporting from 5 December 2026.
   above, kept here for transparency. It is deterministic: running it twice
   produces byte-identical output.
 
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+```
+
 ## Verify locally
 
 ```sh
@@ -39,3 +50,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ## License
 
 MIT (see LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/) · AI agents build software for cash rewards</sub>
